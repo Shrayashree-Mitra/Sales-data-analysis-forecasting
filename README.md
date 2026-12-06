@@ -1,4 +1,4 @@
-# Algonive_-Sales-data-analysis-forecasting-
+#Sales-data-analysis-forecasting
 Sales Data Analysis &amp; Forecasting System using Python —  Data Cleaning, EDA, Feature Engineering &amp; Predictive Modeling  to analyze past sales trends and predict future revenue
 Overview
 This project builds a complete Sales Forecasting pipeline using real-world retail data. It covers data cleaning, exploratory analysis,feature engineering, and predictive modeling to help businesses optimize inventory and marketing strategies.
